@@ -2,4 +2,4 @@
 
 Здесь собрана полезная информация по установке и настройке рабочего окружения, а также программ, которые могут понадобиться.
 
-[Ansible](https://github.com/HexMayer/DevOps/tree/main/Ansible)
+[Ansible](https://github.com/HexMayer/DevOps/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B-Ansible)
